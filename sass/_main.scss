@@ -1,5 +1,3 @@
-@use "variables";
-
 html {
   box-sizing: border-box;
 }
@@ -23,7 +21,7 @@ body {
   -webkit-overflow-scrolling: touch;
   -webkit-text-size-adjust: 100%;
 
-  @media (max-width: variables.$phone-max-width) {
+  @media (max-width: 685px) {
     font-size: 1rem;
   }
 }
@@ -147,7 +145,7 @@ pre {
   border-top: 1px solid rgba(255, 255, 255, .1);
   border-bottom: 1px solid rgba(255, 255, 255, .1);
 
-  @media (max-width: variables.$phone-max-width) {
+  @media (max-width: 685px) {
     white-space: pre-wrap;
     word-wrap: break-word;
   }
@@ -165,7 +163,7 @@ blockquote {
 
   position: relative;
 
-  @media (max-width: variables.$phone-max-width) {
+  @media (max-width: 685px) {
     padding-right: 0;
   }
 
@@ -217,7 +215,7 @@ ol {
     position: relative;
   }
 
-  @media (max-width: variables.$phone-max-width) {
+  @media (max-width: 685px) {
     margin-left: 20px;
   }
 }
@@ -234,7 +232,7 @@ ol ol {
   min-height: 100vh;
   margin: 0 auto;
 
-  @media (max-width: variables.$phone-max-width) {
+  @media (max-width: 685px) {
     padding: 20px;
   }
 }
