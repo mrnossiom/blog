@@ -4,7 +4,7 @@ title = "À propos"
 
 Je suis Milo, un étudiant français de 20 ans qui vit près de Paris.
 J'apprécie explorer la pile technologique que nous utilisons au quotidien pour mieux en comprendre le fonctionnement.
-C'est pour ça que j'aime (entre autres) le bas niveau, les compilateurs, les protocoles et le Rust {{icon(icon="rust")}}.
+C'est pour ça que j'aime (entre autres) le bas niveau, les compilateurs, les moteurs de production (*build systems*), les protocoles et le Rust {{icon(icon="rust")}}.
 
 <!-- > Vous pouvez aussi en lire plus sur mon [parcours de développeur](@/programmer-bio/index.fr.md) ou sur [mon expérience personnelle](@/life-bio.fr.md). -->
 

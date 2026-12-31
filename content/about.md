@@ -4,7 +4,7 @@ title = "About me"
 
 I'm Milo, a 20 y.o. French student based next to Paris.
 I enjoy diving into complex parts of our everyday stack.
-That's why I like (among others) low level stuff, compilers, protocols and Rust {{icon(icon="rust")}}.
+That's why I like (among others) low level stuff, compilers, build systems, protocols and Rust {{icon(icon="rust")}}.
 
 <!-- > You can read about [my whole developer experience](@/programmer-bio/index.md) or about [my personal experience](@/life-bio.md). -->
 
